@@ -1,0 +1,21 @@
+Instalar y configurar el entorno de trabajo utilizando XAMPP en Windows. 
+
+Crear y administrar una base de datos en MySQL mediante phpMyAdmin. 
+
+Implementar la conexión entre Java y MySQL usando MySQL Connector/J. 
+
+Desarrollar un servidor en Java capaz de atender solicitudes mediante sockets. 
+
+Crear un cliente en Java que envíe peticiones y reciba respuestas del servidor. 
+
+Validar el funcionamiento del sistema mediante pruebas de consulta. 
+
+python-jose
+
+oscarpachon-svg
+
+https://github.com/oscarpachon-svg/Proyect.git
+
+git remote add origin https://github.com/oscarpachon-svg/Proyect.git
+git branch -M main
+git push -u origin main
